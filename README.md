@@ -29,11 +29,11 @@ The indicator reflects known export statistics and configured destinations, not 
 
 ### In-game Mod Browser
 
-After the automatic Mindustry catalog has indexed this repository, open **Mods → Mod Browser** and search for **Sector Redirect** or **перенаправление**. The catalog refreshes every few hours. Until the entry appears, install from the release page below.
+The automatic Mindustry mod catalog lists this mod as **Sector Redirect — Landing Pad Supply**. Open **Mods → Mod Browser** and search for **Sector Redirect**, **redirect**, **landing pad**, or **supply**. The catalog refreshes every few hours.
 
 ### JAR
 
-1. Download `Sector-Redirect-1.0.2.jar` from [Releases](https://github.com/andrewmaiorov2010-source/Sector-Redirect/releases/latest).
+1. Download `Sector-Redirect-1.0.3.jar` from [Releases](https://github.com/andrewmaiorov2010-source/Sector-Redirect/releases/latest).
 2. In Mindustry, choose **Mods → Import mod → Import file**, select the JAR, and restart.
 3. When upgrading an older SectorSupplyRedirect JAR manually, replace or remove only that JAR first. The internal mod ID and saved position keys remain unchanged.
 
@@ -57,10 +57,11 @@ Install JDK 17+ and place the official [Mindustry v160.7 desktop JAR](https://gi
 ./gradlew jar
 ```
 
-On Windows use `gradlew.bat jar`. Alternatively pass `-PmindustryJar=/absolute/path/to/Mindustry.jar`. The build writes `build/libs/Sector-Redirect-1.0.2.jar` and does not bundle the game dependency or launch the game.
+On Windows use `gradlew.bat jar`. Alternatively pass `-PmindustryJar=/absolute/path/to/Mindustry.jar`. The build writes `build/libs/Sector-Redirect-1.0.3.jar` and does not bundle the game dependency or launch the game.
 
 ## Versions
 
+- **v1.0.3 — Sector Redirect — Landing Pad Supply:** English display name in catalog and packaged metadata; routing behavior, settings, and UI lifecycle fix are unchanged.
 - **v1.0.2 — Sector Redirect:** adds catalog metadata and branding; fixes the internal version to match the release while preserving the existing ID, settings, and UI lifecycle fix.
 - **v1.0.1 — SectorSupplyRedirect:** restores the floating button after returning from a remote server.
 - **v1.0.0:** initial release.

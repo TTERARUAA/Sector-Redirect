@@ -25,11 +25,11 @@
 
 ### Встроенный браузер модов
 
-Когда каталог Mindustry автоматически добавит репозиторий, откройте **Моды → Браузер модов** и найдите **Sector Redirect** или **перенаправление**. Обновление каталога происходит автоматически раз в несколько часов. Пока запись не появилась, установите мод из релиза ниже.
+Мод есть в каталоге Mindustry под названием **Sector Redirect — Landing Pad Supply**. Откройте **Моды → Браузер модов** и найдите **Sector Redirect**, **redirect**, **landing pad** или **supply**. Обновление каталога происходит автоматически раз в несколько часов.
 
 ### JAR-файл
 
-1. Скачайте `Sector-Redirect-1.0.2.jar` со страницы [Releases](https://github.com/andrewmaiorov2010-source/Sector-Redirect/releases/latest).
+1. Скачайте `Sector-Redirect-1.0.3.jar` со страницы [Releases](https://github.com/andrewmaiorov2010-source/Sector-Redirect/releases/latest).
 2. В Mindustry выберите **Моды → Импортировать мод → Импортировать файл**, укажите JAR и перезапустите игру.
 3. При ручном обновлении замените или удалите только старый JAR SectorSupplyRedirect. Внутренний ID мода и ключи сохранения положения останутся прежними.
 
@@ -47,10 +47,11 @@
 
 ## Сборка
 
-Нужны JDK 17+ и официальный desktop JAR [Mindustry v160.7](https://github.com/Anuken/Mindustry/releases/tag/v160.7) в `libs/Mindustry-v160.7.jar`. Выполните `gradlew.bat jar` в Windows или `./gradlew jar` в других системах. Можно указать путь через `-PmindustryJar=/путь/к/Mindustry.jar`. Результат: `build/libs/Sector-Redirect-1.0.2.jar`. Игра не запускается, библиотека Mindustry в мод не включается.
+Нужны JDK 17+ и официальный desktop JAR [Mindustry v160.7](https://github.com/Anuken/Mindustry/releases/tag/v160.7) в `libs/Mindustry-v160.7.jar`. Выполните `gradlew.bat jar` в Windows или `./gradlew jar` в других системах. Можно указать путь через `-PmindustryJar=/путь/к/Mindustry.jar`. Результат: `build/libs/Sector-Redirect-1.0.3.jar`. Игра не запускается, библиотека Mindustry в мод не включается.
 
 ## Версии
 
+- **v1.0.3 — Sector Redirect — Landing Pad Supply:** английское отображаемое название в каталоге и метаданных JAR; логика, настройки и исправление кнопки сохранены.
 - **v1.0.2 — Sector Redirect:** добавлены метаданные каталога и новый бренд; версия внутри JAR синхронизирована с релизом. Внутренний ID, настройки и исправление кнопки сохранены.
 - **v1.0.1 — SectorSupplyRedirect:** исправлено восстановление кнопки после возвращения с чужого сервера.
 - **v1.0.0:** первый выпуск.

@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.3 — Sector Redirect — Landing Pad Supply
+
+- Changed the displayed mod name to English in catalog and packaged metadata.
+- Bumped the patch version so installed JARs can receive the updated display name.
+- No routing or UI behavior changed.
+
 ## v1.0.2 — Sector Redirect
 
 - Rebranded the public repository and metadata while retaining internal ID `sector-supply-redirect`, Java package/class names, and saved settings.
@@ -16,3 +22,4 @@
 ## v1.0.0
 
 - Initial client-side sector export redirect, draggable button, and route-status indicator.
+
