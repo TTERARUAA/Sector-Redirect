@@ -1,10 +1,20 @@
-name: Build
+name: Build and release
+
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to create
+        required: true
+        type: string
+        default: v1.0.2
+
 permissions:
-  contents: read
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -19,10 +29,23 @@ jobs:
           mkdir -p libs
           curl --fail --location --retry 3 --output libs/Mindustry-v160.7.jar https://github.com/Anuken/Mindustry/releases/download/v160.7/Mindustry.jar
           echo '36d94941a1639478ad1d9be25a9d802c6f77552f400c6da0338b7b019f63a0d1  libs/Mindustry-v160.7.jar' | sha256sum -c -
-      - name: Compile mod
+      - name: Compile mod (does not start the game)
         run: bash gradlew --no-daemon jar
+      - name: Package source archive
+        run: git archive --format=zip --prefix=Sector-Redirect-1.0.2/ --output=Sector-Redirect-1.0.2-source.zip "$GITHUB_SHA"
       - uses: actions/upload-artifact@v4
         with:
-          name: SectorSupplyRedirect
-          path: build/libs/SectorSupplyRedirect.jar
+          name: Sector-Redirect-1.0.2
+          path: |
+            build/libs/Sector-Redirect-1.0.2.jar
+            Sector-Redirect-1.0.2-source.zip
           if-no-files-found: error
+      - name: Publish Mindustry v8 release
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.tag }}
+        run: |
+          test "$GITHUB_REF" = "refs/heads/main"
+          test "$RELEASE_TAG" = "v1.0.2"
+          gh release create "$RELEASE_TAG" --target "$GITHUB_SHA" --title "Sector Redirect v1.0.2 [v160]" --notes "Rebrand and Mindustry mod-catalog metadata. Corrects the internal version to 1.0.2 while retaining the existing mod identity and v1.0.1 UI lifecycle fix." build/libs/Sector-Redirect-1.0.2.jar Sector-Redirect-1.0.2-source.zip

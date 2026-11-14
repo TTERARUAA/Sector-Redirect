@@ -1,8 +1,8 @@
 plugins { id 'java' }
 group = 'ssr'
-version = '1.0.0'
+version = '1.0.2'
 java { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
 def gameJar = providers.gradleProperty('mindustryJar').orElse(layout.projectDirectory.file('libs/Mindustry-v160.7.jar').asFile.absolutePath)
 dependencies { compileOnly files(gameJar) }
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 17 }
-tasks.named('jar') { archiveFileName = 'SectorSupplyRedirect.jar' }
+tasks.named('jar') { archiveFileName = 'Sector-Redirect-1.0.2.jar' }

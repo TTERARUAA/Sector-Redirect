@@ -1,0 +1,9 @@
+name: sector-supply-redirect
+displayName: "Sector Redirect: перенаправление, посадочные площадки"
+author: TTERARUAA
+main: ssr.SectorSupplyRedirect
+version: 1.0.2
+minGameVersion: 160
+java: true
+hidden: true
+description: "Redirects known active same-planet sector exports to the current campaign sector."
