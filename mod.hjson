@@ -6,4 +6,20 @@ version: 1.0.3
 minGameVersion: 160
 java: true
 hidden: true
-description: "Redirects known active same-planet sector exports to the current campaign sector."
+description: '''
+English
+
+Automatically redirects known active resource exports from other captured sectors on the same planet to your current campaign sector with one click.
+
+Adds a draggable HUD button with a red, yellow, or green supply status indicator. The button position is saved, and the button automatically hides on remote servers and reappears when returning to your campaign.
+
+Inactive launch pads are not detected. The indicator reflects known export routes, not confirmed resource deliveries.
+
+Русский
+
+Одним нажатием автоматически перенаправляет известные активные потоки ресурсов из других захваченных секторов той же планеты на текущий сектор кампании.
+
+Добавляет перетаскиваемую кнопку с цветным индикатором поставок: красным, жёлтым и зелёным. Положение кнопки сохраняется. На чужих серверах она автоматически скрывается, а при возвращении в одиночную кампанию появляется снова.
+
+Неактивные посадочные площадки не учитываются. Индикатор показывает состояние известных маршрутов экспорта, а не гарантированную доставку ресурсов.
+'''
