@@ -1,0 +1,9 @@
+name: sector-supply-redirect
+displayName: Sector Supply Redirect
+main: ssr.SectorSupplyRedirect
+version: 1.0.0
+minGameVersion: 160
+java: true
+hidden: true
+author: Codex
+description: "Перенаправление известных экспортных потоков на текущий сектор."

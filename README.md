@@ -1,5 +1,3 @@
-> **Publication in progress:** Source files, release downloads and the Russian documentation have not yet been uploaded. Do not use the links below until the project is complete.
-
 # SectorSupplyRedirect for Mindustry
 
 [![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/andrewmaiorov2010-source/Mindustry-SectorSupplyRedirect/releases/tag/v1.0.0) ![Mindustry](https://img.shields.io/badge/Mindustry-160.7-orange) ![Java](https://img.shields.io/badge/Java-17-blue)
