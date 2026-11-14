@@ -1,6 +1,6 @@
 # SectorSupplyRedirect for Mindustry
 
-[![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/andrewmaiorov2010-source/Mindustry-SectorSupplyRedirect/releases/tag/v1.0.0) ![Mindustry](https://img.shields.io/badge/Mindustry-160.7-orange) ![Java](https://img.shields.io/badge/Java-17-blue)
+[![Release](https://img.shields.io/badge/release-v1.0.1-blue)](https://github.com/andrewmaiorov2010-source/Mindustry-SectorSupplyRedirect/releases/tag/v1.0.1) ![Mindustry](https://img.shields.io/badge/Mindustry-160.7-orange) ![Java](https://img.shields.io/badge/Java-17-blue)
 
 [Русская версия](docs/README.ru.md) · [Releases](https://github.com/andrewmaiorov2010-source/Mindustry-SectorSupplyRedirect/releases) · [Report a problem](https://github.com/andrewmaiorov2010-source/Mindustry-SectorSupplyRedirect/issues)
 
@@ -11,7 +11,7 @@ A lightweight client-side Mindustry mod that redirects known active sector expor
 - Redirect eligible exports with one click in your campaign.
 - Compact draggable HUD button with a saved position.
 - A small status indicator, refreshed automatically.
-- The button is hidden when connected to another player's server.
+- The button is hidden when connected to another player's server and restored on returning to your campaign.
 
 ## Indicator
 
@@ -31,19 +31,22 @@ The indicator describes known export statistics and destination settings, not ph
 
 ## Use
 
-Enter your own campaign sector with a base. Click the floating arrow once to redirect eligible exports; drag it to move it. The position is saved. Hover over the button for the current status. v1.0.0 has a known issue: after visiting another player's server the button can remain hidden when you return to your campaign, until the game is restarted.
+Enter your own campaign sector with a base. Click the floating arrow once to redirect eligible exports; drag it to move it. The position is saved. Hover over the button for the current status.
 
 ## Compatibility and limits
 
 - Target: Mindustry Steam 160.7, Foo’s Client `caab524`, Java 17 bytecode.
-- The original features were manually checked by the author. No multiplayer compatibility guarantee is made.
+- The author manually checked single-player campaign, connecting to another player’s server, and return to campaign without restarting. Compilation was checked against the official 160.7 JAR and Foo’s Client `caab524`. No general multiplayer compatibility guarantee is made.
 - Only captured, same-planet sectors with a base and `anyExports()` true are counted. Its saved mean threshold is 0.01 items/second; rates can be stale. Idle launch pads with zero or unknown exports are not detected or redirected.
 - No individual pads or item quantities are modified. `Sector.info.destination`, `Sector.saveInfo()` and import-cache refreshes use the game's API.
 - The mod hides the UI and disallows redirects for remote clients. A local host may use it only in a supported campaign state. `hidden: true` excludes the mod from the standard mod compatibility list; it is not a guarantee for every server.
 
 ## Versions
 
+- **v1.0.1:** restores the button after returning from a remote server; checks HUD attachment and repeats the check after about three seconds.
 - **v1.0.0:** initial release; known post-multiplayer visibility issue.
+
+The original published v1.0.1 JAR retains internal mod metadata version `1.0.0`; identify it by its release tag and `SectorSupplyRedirect-fixed.jar` filename.
 
 ## Build from source
 

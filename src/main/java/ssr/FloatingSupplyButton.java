@@ -24,6 +24,8 @@ public final class FloatingSupplyButton extends ImageButton {
     public FloatingSupplyButton(){
         super(Icon.downOpen, Styles.defaulti);
         resizeImage(24f);
+        // Group.updateVisibility() also runs for hidden children, unlike act().
+        visible(() -> ui != null && ui.hudfrag != null && SupplyRedirectService.target() != null && ui.hudfrag.shown);
         addListener(new Tooltip(t -> t.label(() -> status == null ? "Данные поставок недоступны" : status.text())));
         addListener(new InputListener(){
             float downX,downY,startX,startY; boolean moved;
@@ -66,7 +68,6 @@ public final class FloatingSupplyButton extends ImageButton {
             lastW=w; lastH=h; lastSize=size;
         }
         boolean available=SupplyRedirectService.target()!=null;
-        visible=available && ui.hudfrag.shown;
         if(available && (elapsed+=delta)>=1.5f) refresh();
         if(!available) status=null;
     }
