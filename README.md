@@ -1,4 +1,6 @@
-# Sector Redirect
+# Sector Redirect: Mindustry campaign supply mod
+
+**По-русски:** мод для перенаправления поставок ресурсов между секторами кампании Mindustry. [Установка и настройка](docs/README.ru.md).
 
 **[Get the JAR](https://github.com/TTERARUAA/Sector-Redirect/releases/latest)** · [Report a bug](https://github.com/TTERARUAA/Sector-Redirect/issues/new/choose) · [Русский](docs/README.ru.md)
 
@@ -9,6 +11,10 @@
 **Sector Redirect** is a client-side Mindustry mod that redirects known active export flows from eligible campaign sectors to the sector you are currently playing. It updates each source sector's destination; it does not change production or launch-pad configuration.
 
 For example, after opening a new sector on the same planet, use the button to point already active exports there. It does not activate idle launch pads.
+
+## How to redirect landing pad supplies in Mindustry
+
+Enter the campaign sector that needs resources and press the floating arrow. The mod redirects known active exports from other captured sectors on the same planet to the sector you are playing. It does not activate idle launch pads; the indicator reports routes, not confirmed deliveries.
 
 ## Features
 
