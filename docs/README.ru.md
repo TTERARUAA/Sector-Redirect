@@ -1,8 +1,10 @@
 # Sector Redirect
 
-[English](../README.md) · [Релизы](https://github.com/andrewmaiorov2010-source/Sector-Redirect/releases) · [Сообщить об ошибке](https://github.com/andrewmaiorov2010-source/Sector-Redirect/issues)
+**[Скачать JAR](https://github.com/TTERARUAA/Sector-Redirect/releases/latest)** · [Сообщить об ошибке](https://github.com/TTERARUAA/Sector-Redirect/issues/new/choose) · [English](../README.md)
 
 **Sector Redirect** — клиентский мод Mindustry для перенаправления известных действующих экспортных потоков с подходящих секторов кампании на текущий сектор. Он меняет пункт назначения источника, не меняя производство и настройки пусковых площадок.
+
+Например, если вы открыли новый сектор на той же планете, можно одним нажатием направить туда уже работающий экспорт. Мод не запускает неактивные площадки.
 
 ## Возможности
 
@@ -29,7 +31,7 @@
 
 ### JAR-файл
 
-1. Скачайте `Sector-Redirect-1.0.3.jar` со страницы [Releases](https://github.com/andrewmaiorov2010-source/Sector-Redirect/releases/latest).
+1. Скачайте `Sector-Redirect-1.0.3.jar` со страницы [Releases](https://github.com/TTERARUAA/Sector-Redirect/releases/latest).
 2. В Mindustry выберите **Моды → Импортировать мод → Импортировать файл**, укажите JAR и перезапустите игру.
 3. При ручном обновлении замените или удалите только старый JAR SectorSupplyRedirect. Внутренний ID мода и ключи сохранения положения останутся прежними.
 

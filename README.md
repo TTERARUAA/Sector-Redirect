@@ -1,12 +1,14 @@
 # Sector Redirect
 
-[![Latest release](https://img.shields.io/github/v/release/andrewmaiorov2010-source/Sector-Redirect?display_name=tag)](https://github.com/andrewmaiorov2010-source/Sector-Redirect/releases/latest)
+**[Get the JAR](https://github.com/TTERARUAA/Sector-Redirect/releases/latest)** · [Report a bug](https://github.com/TTERARUAA/Sector-Redirect/issues/new/choose) · [Русский](docs/README.ru.md)
+
+[![Latest release](https://img.shields.io/github/v/release/TTERARUAA/Sector-Redirect?display_name=tag)](https://github.com/TTERARUAA/Sector-Redirect/releases/latest)
 ![Mindustry 160.7](https://img.shields.io/badge/Mindustry-160.7-orange)
 ![Java 17](https://img.shields.io/badge/Java-17-blue)
 
-[Русская версия](docs/README.ru.md) · [Releases](https://github.com/andrewmaiorov2010-source/Sector-Redirect/releases) · [Issues](https://github.com/andrewmaiorov2010-source/Sector-Redirect/issues)
-
 **Sector Redirect** is a client-side Mindustry mod that redirects known active export flows from eligible campaign sectors to the sector you are currently playing. It updates each source sector's destination; it does not change production or launch-pad configuration.
+
+For example, after opening a new sector on the same planet, use the button to point already active exports there. It does not activate idle launch pads.
 
 ## Features
 
@@ -33,7 +35,7 @@ The automatic Mindustry mod catalog lists this mod as **Sector Redirect — Land
 
 ### JAR
 
-1. Download `Sector-Redirect-1.0.3.jar` from [Releases](https://github.com/andrewmaiorov2010-source/Sector-Redirect/releases/latest).
+1. Download `Sector-Redirect-1.0.3.jar` from [Releases](https://github.com/TTERARUAA/Sector-Redirect/releases/latest).
 2. In Mindustry, choose **Mods → Import mod → Import file**, select the JAR, and restart.
 3. When upgrading an older SectorSupplyRedirect JAR manually, replace or remove only that JAR first. The internal mod ID and saved position keys remain unchanged.
 
@@ -70,4 +72,4 @@ On Windows use `gradlew.bat jar`. Alternatively pass `-PmindustryJar=/absolute/p
 
 The mod's project code is licensed under the [MIT License](LICENSE). Mindustry and the Gradle Wrapper are separate upstream components under their own terms. Built with assistance from OpenAI Codex.
 
-[Source](https://github.com/andrewmaiorov2010-source/Sector-Redirect/tree/main) · [Issues](https://github.com/andrewmaiorov2010-source/Sector-Redirect/issues) · [Releases](https://github.com/andrewmaiorov2010-source/Sector-Redirect/releases)
+[Source](https://github.com/TTERARUAA/Sector-Redirect/tree/main) · [Issues](https://github.com/TTERARUAA/Sector-Redirect/issues) · [Releases](https://github.com/TTERARUAA/Sector-Redirect/releases)
